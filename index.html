@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Marcelo Gomes — Engenharia de Inteligência Artificial</title>
+<meta name="description" content="Marcelo Gomes — desenvolvedor com foco em Engenharia de IA, Python e automação inteligente. Projetos, habilidades e contato." />
+
+<meta property="og:title" content="Marcelo Gomes — Engenharia de Inteligência Artificial" />
+<meta property="og:description" content="Desenvolvedor com foco em Engenharia de IA, Python e automação inteligente." />
+<meta property="og:type" content="website" />
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230a0e12'/%3E%3Cpolyline points='24,22 14,32 24,42' fill='none' stroke='%234ad3f2' stroke-width='4' stroke-linecap='round' stroke-linejoin='round'/%3E%3Cpolyline points='40,22 50,32 40,42' fill='none' stroke='%234ad3f2' stroke-width='4' stroke-linecap='round' stroke-linejoin='round'/%3E%3Cline x1='35' y1='20' x2='29' y2='44' stroke='%234ad3f2' stroke-width='4' stroke-linecap='round'/%3E%3C/svg%3E" />
+<link rel="stylesheet" href="style.css" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+<script src="https://unpkg.com/lucide@0.469.0/dist/umd/lucide.min.js"></script>
+
+
+</head>
+<body>
+
+<a class="skip-link" href="#sobre">Pular para o conteúdo</a>
+<header class="navbar" id="navbar">
+  <div class="container nav-inner">
+    <a class="logo" href="#hero" aria-label="Início">
+      <span class="logo-name" id="logoName">Seu Nome</span>
+    </a>
+    <nav class="nav-links" aria-label="Navegação principal">
+      <a href="#sobre">Sobre</a>
+      <a href="#skills">Skills</a>
+      <a href="#projetos">Projetos</a>
+    </nav>
+    <a class="nav-cta" href="#contato"><i data-lucide="mail"></i>Contato</a>
+    <button class="nav-burger" id="burger" aria-label="Abrir menu" aria-expanded="false" aria-controls="mobileMenu">
+      <i data-lucide="menu" class="icon-menu"></i>
+      <i data-lucide="x" class="icon-close"></i>
+    </button>
+  </div>
+</header>
+
+<nav class="mobile-menu" id="mobileMenu" aria-label="Menu móvel">
+  <a href="#sobre">Sobre <span>01</span></a>
+  <a href="#skills">Skills <span>02</span></a>
+  <a href="#projetos">Projetos <span>03</span></a>
+  <a href="#contato">Contato <span>04</span></a>
+</nav>
+
+<main>
+
+<section class="hero" id="hero">
+  <div class="container hero-grid">
+    <div>
+      <h1 class="reveal" id="heroTitle" style="--d:.08s"></h1>
+      <div class="hero-desc reveal" id="heroDesc" style="--d:.16s"></div>
+      <div class="hero-actions reveal" style="--d:.24s">
+        <a class="btn btn-primary" href="#projetos">Explorar projetos <i data-lucide="arrow-right"></i></a>
+        <a class="btn btn-ghost" href="#contato">Entrar em contato</a>
+      </div>
+      <div class="hero-status reveal" style="--d:.32s">
+        <span class="pulse-dot" aria-hidden="true"></span>
+        <span id="heroStatus">DISPONÍVEL PARA NOVOS PROJETOS</span>
+      </div>
+    </div>
+
+    <div class="photo-wrap reveal" style="--d:.2s">
+      <span class="cross tl" aria-hidden="true">+</span>
+      <span class="cross br" aria-hidden="true">+</span>
+      <div class="photo-frame">
+        <div class="photo-body" id="photoBody">
+          <i class="pc a"></i><i class="pc b"></i><i class="pc c"></i><i class="pc d"></i>
+          <img id="photoImg" alt="Foto de Marcelo Gomes" />
+          
+          </div>
+        </div>
+    </div>
+  </div>
+</section>
+
+<section id="sobre">
+  <div class="container">
+    <div class="sec-head reveal"><span class="sec-num">01</span><span class="sec-line"></span><span class="sec-tag">SOBRE MIM</span></div>
+    <h2 class="sec-title reveal">Por trás do <span class="hl">código</span></h2>
+
+    <div class="about-grid">
+      <div class="about-text reveal">
+        <div id="aboutParagraphs"></div>
+        <div class="about-interests">
+          <h3>INTERESSES TECNOLÓGICOS</h3>
+          <div class="chips" id="interests"></div>
+        </div>
+      </div>
+
+      <dl class="spec reveal" style="--d:.12s" id="specSheet"></dl>
+    </div>
+  </div>
+</section>
+
+<section id="skills" aria-labelledby="skillsTitle">
+  <div class="container">
+    <div class="sec-head reveal"><span class="sec-num">02</span><span class="sec-line"></span><span class="sec-tag">SKILLS & TECNOLOGIAS</span></div>
+    <h2 class="sk-title reveal" id="skillsTitle">SKILLS</h2>
+    <p class="sk-sub reveal" id="skillsSub"></p>
+    <div class="sk-grid" id="skillsList"></div>
+  </div>
+</section>
+
+<section id="projetos">
+  <div class="container">
+    <div class="sec-head reveal"><span class="sec-num">03</span><span class="sec-line"></span><span class="sec-tag">PROJETOS</span></div>
+    <h2 class="sec-title reveal">Meus <span class="hl">projetos</span></h2>
+    <div class="projects-grid" id="projectsGrid"></div>
+  </div>
+</section>
+
+<section id="contato" class="contact">
+  <div class="container contact-inner">
+    <div class="sec-head reveal"><span class="sec-num">04</span><span class="sec-line"></span><span class="sec-tag">CONTATO</span></div>
+    <h2 class="sec-title reveal">Vamos construir algo <span class="hl">juntos</span></h2>
+    <p class="contact-sub reveal" id="contactSub"></p>
+    <div class="contact-rows reveal" id="contactRows" style="--d:.1s"></div>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <div class="container">
+    <div class="foot-grid">
+      <div class="foot-brand">
+        <a class="logo" href="#hero">
+          <span class="logo-name" id="logoNameFooter">Seu Nome</span>
+        </a>
+      </div>
+      <nav class="foot-nav" aria-label="Navegação do rodapé">
+        <a href="#sobre">Sobre</a>
+        <a href="#skills">Skills</a>
+        <a href="#projetos">Projetos</a>
+        <a href="#contato">Contato</a>
+      </nav>
+      <a class="foot-top" href="#hero">VOLTAR AO TOPO <i data-lucide="arrow-up"></i></a>
+    </div>
+    <div class="foot-base">
+      <span>© <span id="year"></span> <span id="footName">Seu Nome</span> — Todos os direitos reservados</span>
+    </div>
+  </div>
+</footer>
+
+<div class="viewer" id="viewer" role="dialog" aria-modal="true" aria-labelledby="vName" hidden>
+  <div class="v-panel">
+    <div class="v-stage">
+      <div class="v-bar">
+        <span class="dots" aria-hidden="true"><i></i><i></i><i></i></span>
+        <span class="v-url" id="vUrl">pré-visualização</span>
+        <div class="v-devices">
+          <button class="v-btn on" type="button" data-dev="desktop" aria-label="Visão desktop" title="Desktop"><i data-lucide="monitor"></i></button>
+          <button class="v-btn" type="button" data-dev="mobile" aria-label="Visão celular" title="Celular"><i data-lucide="smartphone"></i></button>
+        </div>
+        <button class="v-btn" type="button" id="vClose" aria-label="Fechar visualização" title="Fechar (Esc)"><i data-lucide="x"></i></button>
+      </div>
+      <div class="v-frame-wrap" id="vFrameWrap">
+        <iframe id="vFrame" title="Pré-visualização do projeto" sandbox="allow-scripts allow-forms allow-modals allow-popups"></iframe>
+      </div>
+    </div>
+    <aside class="v-side" id="vSide" tabindex="-1">
+      <span class="v-cat" id="vCat"></span>
+      <h3 id="vName"></h3>
+      <h4>O QUE É</h4>
+      <p id="vAbout"></p>
+      <h4>O QUE ELE FAZ</h4>
+      <ul class="v-feat" id="vFeat"></ul>
+      <h4>LINGUAGENS USADAS</h4>
+      <div class="lang-bar" id="vLangBar" aria-hidden="true"></div>
+      <ul class="lang-list" id="vLangList"></ul>
+      <h4>TECNOLOGIAS</h4>
+      <ul class="proj-tech" id="vTech"></ul>
+      <p class="v-note" id="vNote" hidden></p>
+      <a class="btn btn-ghost" id="vRepo" target="_blank" rel="noopener"></a>
+    </aside>
+  </div>
+</div>
+
+<div class="toast" id="toast" role="status"><i data-lucide="info"></i><span id="toastMsg"></span></div>
+
+<script src="assets.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
